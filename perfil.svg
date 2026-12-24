@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 952" width="1200" height="952">
+  <defs><radialGradient id="l" cx=".86" cy="1.05" r=".75"><stop offset="0" stop-color="#9A4A2C" stop-opacity=".85"/><stop offset=".45" stop-color="#4A2419" stop-opacity=".5"/><stop offset="1" stop-color="#121110" stop-opacity="0"/></radialGradient></defs>
+  <style>.s{font-family:'Iowan Old Style','Palatino Linotype',Georgia,serif;fill:#EDE8DF}.a{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8F8A82}.k{font-size:16px;letter-spacing:3px}.c{fill:#121110;stroke:#2A2724}</style>
+  <rect class="c" x="1" y="1" width="1198" height="418" rx="14"/>
+  <rect x="1" y="1" width="1198" height="418" rx="14" fill="url(#l)"/>
+  <text class="a k" x="56" y="68">BEGORUBIOC</text>
+  <text class="a k" x="1144" y="68" text-anchor="end">MEXICO CITY</text>
+  <text class="s" x="52" y="286" font-size="144">Begoña Rubio</text>
+  <text class="s" x="58" y="358" font-size="36" font-style="italic" style="fill:#C9C1B5">Marketing and content, built with AI.</text>
+  <rect class="c" x="1" y="436" width="691" height="308" rx="14"/>
+  <rect class="c" x="708" y="436" width="491" height="308" rx="14"/>
+  <text class="a k" x="44" y="494">NOW</text>
+  <text class="s" x="42" y="582" font-size="66">Arcania Studio</text>
+  <text class="a" x="44" y="646" font-size="23" style="fill:#C9C1B5">Founder. AI-generated multimedia content,</text>
+  <text class="a" x="44" y="682" font-size="23" style="fill:#C9C1B5">positioning, strategy and marketing management.</text>
+  <text class="a k" x="752" y="494">BEFORE</text>
+  <text class="s" x="752" y="544" font-size="30">Head of Marketing</text>
+  <text class="a" x="752" y="571" font-size="18">QiHealth (Habits AI)</text>
+  <text class="s" x="752" y="616" font-size="30">Marketing Analyst</text>
+  <text class="a" x="752" y="643" font-size="18">SocialPro México</text>
+  <text class="s" x="752" y="688" font-size="30">Content</text>
+  <text class="a" x="752" y="715" font-size="18">Reinserta, Papel Maché</text>
+  <rect class="c" x="1" y="760" width="1198" height="190" rx="14"/>
+  <text class="a k" x="44" y="816">TOOLS</text>
+  <text class="s" x="44" y="868" font-size="36">Claude Code · Higgsfield · HyperFrames · ElevenLabs</text>
+  <text class="s" x="44" y="916" font-size="36" style="fill:#C9C1B5">Meta Ads · Google Analytics · Shopify</text>
+</svg>
